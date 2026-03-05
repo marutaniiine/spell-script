@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- 背景 -->
+  <rect width="64" height="64" rx="12" fill="#0a0a1a"/>
+  <!-- 魔法陣の円 -->
+  <circle cx="32" cy="32" r="26" fill="none" stroke="#7c4dff" stroke-width="2" opacity="0.8"/>
+  <!-- コード記号 < > -->
+  <text x="32" y="40" text-anchor="middle" font-family="monospace" font-size="24" font-weight="bold" fill="url(#g)">⚡</text>
+  <!-- グラデーション -->
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7c4dff"/>
+      <stop offset="50%" stop-color="#00e5ff"/>
+      <stop offset="100%" stop-color="#ffd740"/>
+    </linearGradient>
+  </defs>
+</svg>
